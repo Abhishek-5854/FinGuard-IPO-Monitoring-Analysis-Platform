@@ -1,0 +1,334 @@
+[
+  {
+    "timestamp": "2025-12-01T11:15:33.861198",
+    "summary": {
+      "successful_downloads": 0,
+      "failed_downloads": 0,
+      "total_errors": 1,
+      "data_mismatches": 0
+    },
+    "errors": [
+      {
+        "source": "chittorgarh",
+        "error_type": "general_error",
+        "error_message": "Error fetching Chittorgarh data: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",
+        "company_name": null,
+        "file_url": null,
+        "timestamp": "2025-12-01T11:15:33.858203"
+      }
+    ],
+    "data_mismatches": []
+  },
+  {
+    "timestamp": "2025-12-01T11:15:33.861198",
+    "summary": {
+      "successful_downloads": 0,
+      "failed_downloads": 0,
+      "total_errors": 1,
+      "data_mismatches": 0
+    },
+    "errors": [
+      {
+        "source": "chittorgarh",
+        "error_type": "general_error",
+        "error_message": "Error fetching Chittorgarh data: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",
+        "company_name": null,
+        "file_url": null,
+        "timestamp": "2025-12-01T11:15:33.858203"
+      }
+    ],
+    "data_mismatches": []
+  },
+  {
+    "timestamp": "2025-12-01T11:15:33.861198",
+    "summary": {
+      "successful_downloads": 0,
+      "failed_downloads": 0,
+      "total_errors": 2,
+      "data_mismatches": 0
+    },
+    "errors": [
+      {
+        "source": "sebi",
+        "error_type": "download_error",
+        "error_message": "Error downloading PDF for Om Freight Forwarders Limited: peer closed connection without sending complete message body (received 14258231 bytes, expected 19419117)",
+        "company_name": "Om Freight Forwarders Limited",
+        "file_url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1759212079667.pdf",
+        "timestamp": "2025-12-01T11:15:33.858203"
+      },
+      {
+        "source": "chittorgarh",
+        "error_type": "general_error",
+        "error_message": "Error fetching Chittorgarh data: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",
+        "company_name": null,
+        "file_url": null,
+        "timestamp": "2025-12-01T11:15:33.858203"
+      }
+    ],
+    "data_mismatches": []
+  },
+  {
+    "timestamp": "2025-12-01T11:15:33.861198",
+    "summary": {
+      "successful_downloads": 0,
+      "failed_downloads": 0,
+      "total_errors": 2,
+      "data_mismatches": 0
+    },
+    "errors": [
+      {
+        "source": "sebi",
+        "error_type": "download_error",
+        "error_message": "Error downloading PDF for Om Freight Forwarders Limited: peer closed connection without sending complete message body (received 14258231 bytes, expected 19419117)",
+        "company_name": "Om Freight Forwarders Limited",
+        "file_url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1759212079667.pdf",
+        "timestamp": "2025-12-01T11:15:33.858203"
+      },
+      {
+        "source": "chittorgarh",
+        "error_type": "general_error",
+        "error_message": "Error fetching Chittorgarh data: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",
+        "company_name": null,
+        "file_url": null,
+        "timestamp": "2025-12-01T11:15:33.858203"
+      }
+    ],
+    "data_mismatches": []
+  },
+  {
+    "timestamp": "2025-12-01T12:32:02.368594",
+    "summary": {
+      "successful_downloads": 0,
+      "failed_downloads": 0,
+      "total_errors": 0,
+      "data_mismatches": 6
+    },
+    "errors": [],
+    "data_mismatches": [
+      "Meesho Limited: timeline: SEBI='Nov 28, 2025' vs Chittorgarh='3-5 Dec'",
+      "Meesho Limited: status: SEBI='Filed' vs Chittorgarh='Upcoming'",
+      "Aequs Limited: timeline: SEBI='Nov 27, 2025' vs Chittorgarh='3-5 Dec'",
+      "Aequs Limited: status: SEBI='Filed' vs Chittorgarh='Upcoming'",
+      "Excelsoft Technologies Limited: timeline: SEBI='Nov 11, 2025' vs Chittorgarh='28-2 Dec'",
+      "Excelsoft Technologies Limited: status: SEBI='Filed' vs Chittorgarh='Upcoming'"
+    ]
+  },
+  {
+    "timestamp": "2025-12-01T12:32:02.368594",
+    "summary": {
+      "successful_downloads": 0,
+      "failed_downloads": 0,
+      "total_errors": 0,
+      "data_mismatches": 6
+    },
+    "errors": [],
+    "data_mismatches": [
+      "Meesho Limited: timeline: SEBI='Nov 28, 2025' vs Chittorgarh='3-5 Dec'",
+      "Meesho Limited: status: SEBI='Filed' vs Chittorgarh='Upcoming'",
+      "Aequs Limited: timeline: SEBI='Nov 27, 2025' vs Chittorgarh='3-5 Dec'",
+      "Aequs Limited: status: SEBI='Filed' vs Chittorgarh='Upcoming'",
+      "Excelsoft Technologies Limited: timeline: SEBI='Nov 11, 2025' vs Chittorgarh='28-2 Dec'",
+      "Excelsoft Technologies Limited: status: SEBI='Filed' vs Chittorgarh='Upcoming'"
+    ]
+  },
+  {
+    "timestamp": "2025-12-01T14:45:54.570073",
+    "summary": {
+      "successful_downloads": 0,
+      "failed_downloads": 0,
+      "total_errors": 1,
+      "data_mismatches": 0
+    },
+    "errors": [
+      {
+        "source": "chittorgarh",
+        "error_type": "http_error",
+        "error_message": "HTTP 522 when fetching IPO list",
+        "company_name": null,
+        "file_url": null,
+        "timestamp": "2025-12-01T14:45:54.568563"
+      }
+    ],
+    "data_mismatches": []
+  },
+  {
+    "timestamp": "2025-12-01T14:45:54.570073",
+    "summary": {
+      "successful_downloads": 0,
+      "failed_downloads": 0,
+      "total_errors": 1,
+      "data_mismatches": 0
+    },
+    "errors": [
+      {
+        "source": "chittorgarh",
+        "error_type": "http_error",
+        "error_message": "HTTP 522 when fetching IPO list",
+        "company_name": null,
+        "file_url": null,
+        "timestamp": "2025-12-01T14:45:54.568563"
+      }
+    ],
+    "data_mismatches": []
+  },
+  {
+    "timestamp": "2025-12-01T14:45:54.570073",
+    "summary": {
+      "successful_downloads": 0,
+      "failed_downloads": 0,
+      "total_errors": 1,
+      "data_mismatches": 0
+    },
+    "errors": [
+      {
+        "source": "scheduler",
+        "error_type": "general_error",
+        "error_message": "Error in scheduled task: (sqlite3.OperationalError) no such column: ipos.company_url\n[SQL: SELECT ipos.id, ipos.company_name, ipos.company_url, ipos.issue_size, ipos.retail_quota, ipos.price_band, ipos.timeline, ipos.open_date, ipos.close_date, ipos.status, ipos.ipo_type, ipos.gmp, ipos.listing_gain, ipos.document_url, ipos.rhp_file_path, ipos.risk_score, ipos.ai_analysis, ipos.created_at, ipos.updated_at \nFROM ipos \nWHERE ipos.company_name = ?]\n[parameters: ('Meesho',)]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)",
+        "company_name": null,
+        "file_url": null,
+        "timestamp": "2025-12-01T14:45:54.568563"
+      }
+    ],
+    "data_mismatches": []
+  },
+  {
+    "timestamp": "2025-12-01T14:45:54.570073",
+    "summary": {
+      "successful_downloads": 0,
+      "failed_downloads": 0,
+      "total_errors": 1,
+      "data_mismatches": 0
+    },
+    "errors": [
+      {
+        "source": "scheduler",
+        "error_type": "general_error",
+        "error_message": "Error in scheduled task: (sqlite3.OperationalError) no such column: ipos.company_url\n[SQL: SELECT ipos.id, ipos.company_name, ipos.company_url, ipos.issue_size, ipos.retail_quota, ipos.price_band, ipos.timeline, ipos.open_date, ipos.close_date, ipos.status, ipos.ipo_type, ipos.gmp, ipos.listing_gain, ipos.document_url, ipos.rhp_file_path, ipos.risk_score, ipos.ai_analysis, ipos.created_at, ipos.updated_at \nFROM ipos \nWHERE ipos.company_name = ?]\n[parameters: ('Meesho',)]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)",
+        "company_name": null,
+        "file_url": null,
+        "timestamp": "2025-12-01T14:45:54.568563"
+      }
+    ],
+    "data_mismatches": []
+  },
+  {
+    "timestamp": "2025-12-01T15:23:54.181315",
+    "summary": {
+      "successful_downloads": 0,
+      "failed_downloads": 0,
+      "total_errors": 1,
+      "data_mismatches": 0
+    },
+    "errors": [
+      {
+        "source": "scheduler",
+        "error_type": "general_error",
+        "error_message": "Error in scheduled task: (sqlite3.OperationalError) no such table: ipos\n[SQL: SELECT ipos.id, ipos.company_name, ipos.company_url, ipos.issue_size, ipos.retail_quota, ipos.price_band, ipos.timeline, ipos.open_date, ipos.close_date, ipos.status, ipos.ipo_type, ipos.gmp, ipos.listing_gain, ipos.document_url, ipos.rhp_file_path, ipos.risk_score, ipos.ai_analysis, ipos.created_at, ipos.updated_at \nFROM ipos \nWHERE ipos.company_name = ?]\n[parameters: ('Vidya Wires',)]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)",
+        "company_name": null,
+        "file_url": null,
+        "timestamp": "2025-12-01T15:23:54.179312"
+      }
+    ],
+    "data_mismatches": []
+  },
+  {
+    "timestamp": "2025-12-01T15:23:54.181315",
+    "summary": {
+      "successful_downloads": 0,
+      "failed_downloads": 0,
+      "total_errors": 1,
+      "data_mismatches": 0
+    },
+    "errors": [
+      {
+        "source": "scheduler",
+        "error_type": "general_error",
+        "error_message": "Error in scheduled task: (sqlite3.OperationalError) no such table: ipos\n[SQL: SELECT ipos.id, ipos.company_name, ipos.company_url, ipos.issue_size, ipos.retail_quota, ipos.price_band, ipos.timeline, ipos.open_date, ipos.close_date, ipos.status, ipos.ipo_type, ipos.gmp, ipos.listing_gain, ipos.document_url, ipos.rhp_file_path, ipos.risk_score, ipos.ai_analysis, ipos.created_at, ipos.updated_at \nFROM ipos \nWHERE ipos.company_name = ?]\n[parameters: ('Vidya Wires',)]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)",
+        "company_name": null,
+        "file_url": null,
+        "timestamp": "2025-12-01T15:23:54.179312"
+      }
+    ],
+    "data_mismatches": []
+  },
+  {
+    "timestamp": "2025-12-08T15:03:21.866914",
+    "summary": {
+      "successful_downloads": 0,
+      "failed_downloads": 0,
+      "total_errors": 1,
+      "data_mismatches": 0
+    },
+    "errors": [
+      {
+        "source": "scheduler",
+        "error_type": "general_error",
+        "error_message": "Error in scheduled task: (sqlite3.OperationalError) no such column: ipos.financials\n[SQL: SELECT ipos.id, ipos.company_name, ipos.company_url, ipos.issue_size, ipos.retail_quota, ipos.price_band, ipos.timeline, ipos.open_date, ipos.close_date, ipos.status, ipos.ipo_type, ipos.gmp, ipos.listing_gain, ipos.financials, ipos.gmp_history, ipos.document_url, ipos.rhp_file_path, ipos.risk_score, ipos.ai_analysis, ipos.created_at, ipos.updated_at \nFROM ipos \nWHERE ipos.company_name = ?]\n[parameters: ('Meesho',)]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)",
+        "company_name": null,
+        "file_url": null,
+        "timestamp": "2025-12-08T15:03:21.865913"
+      }
+    ],
+    "data_mismatches": []
+  },
+  {
+    "timestamp": "2025-12-08T15:03:21.866914",
+    "summary": {
+      "successful_downloads": 0,
+      "failed_downloads": 0,
+      "total_errors": 1,
+      "data_mismatches": 0
+    },
+    "errors": [
+      {
+        "source": "scheduler",
+        "error_type": "general_error",
+        "error_message": "Error in scheduled task: (sqlite3.OperationalError) no such column: ipos.financials\n[SQL: SELECT ipos.id, ipos.company_name, ipos.company_url, ipos.issue_size, ipos.retail_quota, ipos.price_band, ipos.timeline, ipos.open_date, ipos.close_date, ipos.status, ipos.ipo_type, ipos.gmp, ipos.listing_gain, ipos.financials, ipos.gmp_history, ipos.document_url, ipos.rhp_file_path, ipos.risk_score, ipos.ai_analysis, ipos.created_at, ipos.updated_at \nFROM ipos \nWHERE ipos.company_name = ?]\n[parameters: ('Meesho',)]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)",
+        "company_name": null,
+        "file_url": null,
+        "timestamp": "2025-12-08T15:03:21.865913"
+      }
+    ],
+    "data_mismatches": []
+  },
+  {
+    "timestamp": "2025-12-09T11:07:06.996412",
+    "summary": {
+      "successful_downloads": 0,
+      "failed_downloads": 0,
+      "total_errors": 1,
+      "data_mismatches": 0
+    },
+    "errors": [
+      {
+        "source": "chittorgarh",
+        "error_type": "general_error",
+        "error_message": "Error fetching Chittorgarh data: [Errno 11001] getaddrinfo failed",
+        "company_name": null,
+        "file_url": null,
+        "timestamp": "2025-12-09T11:07:06.996412"
+      }
+    ],
+    "data_mismatches": []
+  },
+  {
+    "timestamp": "2025-12-09T11:07:06.996412",
+    "summary": {
+      "successful_downloads": 0,
+      "failed_downloads": 0,
+      "total_errors": 1,
+      "data_mismatches": 0
+    },
+    "errors": [
+      {
+        "source": "chittorgarh",
+        "error_type": "general_error",
+        "error_message": "Error fetching Chittorgarh data: [Errno 11001] getaddrinfo failed",
+        "company_name": null,
+        "file_url": null,
+        "timestamp": "2025-12-09T11:07:06.996412"
+      }
+    ],
+    "data_mismatches": []
+  }
+]

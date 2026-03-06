@@ -1,0 +1,33 @@
+.ipo-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(30, 58, 95, 0.08);
+    margin-bottom: 24px;
+}
+
+.ipo-table th,
+.ipo-table td {
+    padding: 12px 16px;
+    text-align: left;
+}
+
+.ipo-table th {
+    background: #e2e8f0;
+    color: #1e293b;
+    font-weight: 600;
+}
+
+.ipo-table tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.ipo-table tr:last-child {
+    border-bottom: none;
+}
+
+.ipo-table td {
+    color: #22223b;
+}

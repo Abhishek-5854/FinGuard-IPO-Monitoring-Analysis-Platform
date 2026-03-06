@@ -1,0 +1,18 @@
+.audit-summary {
+    background: #fff;
+    color: #22223b;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(30, 58, 95, 0.08);
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.audit-summary-header {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.audit-summary-content {
+    font-size: 1rem;
+}
